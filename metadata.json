@@ -1,0 +1,6 @@
+{
+  "name": "Dukaan Dost",
+  "description": "Smart shop management dashboard for small businesses in Pakistan with PKR financials, inventory, sales, khata ledger, purchases, and reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

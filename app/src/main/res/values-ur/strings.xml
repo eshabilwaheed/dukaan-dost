@@ -1,0 +1,637 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name & Branding -->
+    <string name="app_name">دکان دوست</string>
+    <string name="brand_tagline">کاروبار اور دکان کا آسان نظام</string>
+    <string name="brand_subtitle">دکان کا آسان حساب کتاب</string>
+    <string name="my_business_fallback">میرا کاروبار</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">ڈیش بورڈ</string>
+    <string name="nav_products">اشیاء</string>
+    <string name="nav_inventory">اسٹاک</string>
+    <string name="nav_sales">فروخت</string>
+    <string name="nav_customers">گاہک</string>
+    <string name="nav_purchases">خریداری</string>
+    <string name="nav_suppliers">سپلائرز</string>
+    <string name="nav_expenses">اخراجات</string>
+    <string name="nav_financials">مالیات</string>
+    <string name="nav_reports">رپورٹس</string>
+    <string name="nav_settings">سیٹنگز</string>
+
+    <!-- Navigation groups -->
+    <string name="group_overview">خلاصہ</string>
+    <string name="group_catalog">اشیاء اور اسٹاک</string>
+    <string name="group_transactions">لین دین</string>
+    <string name="group_finance">مالیات اور رپورٹس</string>
+
+    <!-- Global actions & accessibility -->
+    <string name="action_quick_sale">نئی فروخت</string>
+    <string name="action_quick_sale_short">بل</string>
+    <string name="action_add_expense">خرچ درج کریں</string>
+    <string name="action_add_product">نئی چیز شامل کریں</string>
+    <string name="action_customers">گاہک</string>
+    <string name="action_search">ریکارڈ تلاش کریں…</string>
+    <string name="action_clear_search">تلاش صاف کریں</string>
+    <string name="action_open_menu">مینو کھولیں</string>
+    <string name="action_open_settings">سیٹنگز کھولیں</string>
+    <string name="action_close_dialog">بند کریں</string>
+    <string name="action_cancel">منسوخ</string>
+    <string name="action_save">محفوظ کریں</string>
+    <string name="action_saving">محفوظ ہو رہا ہے…</string>
+    <string name="action_details">تفصیل</string>
+    <string name="action_all_sales">تمام فروخت</string>
+    <string name="action_inventory">اسٹاک دیکھیں</string>
+    <string name="action_switch_light">ہلکا روشن رنگ لگائیں</string>
+    <string name="action_switch_dark">گہرا رنگ (رات کا موڈ) لگائیں</string>
+    <string name="action_decrease_qty">مقدار کم کریں</string>
+    <string name="action_increase_qty">مقدار بڑھائیں</string>
+    <string name="currency_code">PKR</string>
+
+    <!-- Language selector -->
+    <string name="language_label">زبان</string>
+    <string name="language_english">English</string>
+    <string name="language_urdu">اردو</string>
+    <string name="language_setting_title">ایپ کی زبان</string>
+    <string name="language_setting_subtitle">اپنی مرضی سے انگریزی یا اردو منتخب کریں۔</string>
+
+    <!-- Business types -->
+    <string name="type_grocery">کریانہ</string>
+    <string name="type_general_store">جنرل اسٹور</string>
+    <string name="type_clothing">کپڑا</string>
+    <string name="type_electronics">الیکٹرانکس</string>
+    <string name="type_stationery">اسٹیشنری</string>
+    <string name="type_wholesale">ہول سیل</string>
+    <string name="type_other">دیگر</string>
+
+    <!-- Time ranges -->
+    <string name="range_today">آج</string>
+    <string name="range_week">7 دن</string>
+    <string name="range_month">30 دن</string>
+
+    <!-- Payment methods -->
+    <string name="method_cash">نقد</string>
+    <string name="method_jazzcash">جاز کیش</string>
+    <string name="method_easypaisa">ایزی پیسہ</string>
+    <string name="method_bank">بینک</string>
+    <string name="method_khata">ادھار</string>
+
+    <!-- Payment & stock statuses -->
+    <string name="status_paid">ادا شدہ</string>
+    <string name="status_partial">جزوی ادائیگی</string>
+    <string name="status_credit">ادھار</string>
+    <string name="status_pending">زیر التوا</string>
+    <string name="status_received">موصول شدہ</string>
+    <string name="status_in_stock">موجود ہے</string>
+    <string name="status_low_stock">کم اسٹاک</string>
+    <string name="status_out_of_stock">ختم ہوگیا</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting_named">خوش آمدید، %1$s</string>
+    <string name="dashboard_greeting_plain">خوش آمدید</string>
+    <string name="dashboard_revenue_title">کل فروخت (%1$s)</string>
+    <string name="dashboard_invoices_count">%1$d بل درج ہیں</string>
+    <string name="dashboard_profit_title">اندازاً خالص منافع</string>
+    <string name="dashboard_expenses_inline">اخراجات: %1$s</string>
+    <string name="dashboard_margin_badge">%1$s%% منافع</string>
+    <string name="dashboard_cash_title">نقد اور موبائل اکاؤنٹس</string>
+    <string name="dashboard_accounts_count">%1$d فعال اکاؤنٹس</string>
+    <string name="dashboard_credit_title">گاہکوں کے ذمے ادھار</string>
+    <string name="dashboard_credit_accounts">%1$d ادھار کھاتے</string>
+    <string name="dashboard_stock_alerts_badge">%1$d اسٹاک الرٹ</string>
+    <string name="dashboard_stock_healthy">اسٹاک درست ہے</string>
+    <string name="dashboard_cashflow_title">آمدنی اور اخراجات کا جائزہ</string>
+    <string name="dashboard_cashflow_subtitle">فروخت بمقابلہ اخراجات (%1$s)</string>
+    <string name="dashboard_chart_sales">فروخت (%1$s)</string>
+    <string name="dashboard_chart_expenses">اخراجات (%1$s)</string>
+    <string name="dashboard_recent_title">حالیہ لین دین</string>
+    <string name="dashboard_recent_subtitle">بل نمبر، گاہک، چیز یا ادائیگی کا طریقہ تلاش کریں</string>
+    <string name="dashboard_search_placeholder">بل نمبر، گاہک، چیز یا نقد/ادھار تلاش کریں…</string>
+    <string name="dashboard_sales_ledger_title">فروخت کا کھاتہ</string>
+    <string name="dashboard_sales_ledger_subtitle">%1$d ریکارڈ  •  اسٹاک کی مالیت %2$s</string>
+    <string name="dashboard_sales_empty">\"%1$s\" کے مطابق کوئی فروخت نہیں ملی۔</string>
+    <string name="dashboard_wallets_title">نقد اور موبائل اکاؤنٹس</string>
+    <string name="dashboard_wallets_total">کل %1$s</string>
+    <string name="dashboard_reorder_title">کم مال کی اطلاع (%1$d)</string>
+    <string name="dashboard_reorder_subtitle">وہ چیزیں جو ختم ہونے کے قریب ہیں</string>
+    <string name="dashboard_reorder_warning_cd">مال کم ہونے کی اطلاع</string>
+    <string name="dashboard_reorder_item_meta">%1$s  •  %2$d %3$s باقی (کم از کم %4$d)</string>
+    <string name="chart_axis_zero">0</string>
+    <string name="chart_empty_hint">رجحان دیکھنے کے لیے پہلی فروخت یا خرچ درج کریں۔</string>
+    <string name="chart_day_mon">پیر</string>
+    <string name="chart_day_tue">منگل</string>
+    <string name="chart_day_wed">بدھ</string>
+    <string name="chart_day_thu">جمعرات</string>
+    <string name="chart_day_fri">جمعہ</string>
+    <string name="chart_day_sat">ہفتہ</string>
+    <string name="chart_day_sun">اتوار</string>
+    <string name="chart_week_label">ہفتہ %1$s</string>
+
+    <!-- Common table headers & messages -->
+    <string name="empty_records">کوئی مطابق ریکارڈ نہیں ملا۔</string>
+    <string name="col_invoice">بل نمبر</string>
+    <string name="col_customer">گاہک</string>
+    <string name="col_item">چیز</string>
+    <string name="col_method">طریقہ</string>
+    <string name="col_status">حالت</string>
+    <string name="col_amount">رقم</string>
+    <string name="col_sku">چیز کا نمبر</string>
+    <string name="col_product">چیز کا نام</string>
+    <string name="col_category">قسم</string>
+    <string name="col_unit">اکائی</string>
+    <string name="col_purchase_price">خرید قیمت</string>
+    <string name="col_sale_price">فروخت قیمت</string>
+    <string name="col_quantity">مقدار</string>
+    <string name="col_reorder_level">کم مال کی حد</string>
+    <string name="col_value">مالیت</string>
+    <string name="col_phone">فون</string>
+    <string name="col_location">علاقہ</string>
+    <string name="col_lifetime">کل خریداری</string>
+    <string name="col_balance_due">لینے والا ادھار</string>
+    <string name="col_po_no">آرڈر نمبر</string>
+    <string name="col_supplier">سپلائر</string>
+    <string name="col_items">سامان</string>
+    <string name="col_orders">آرڈرز</string>
+    <string name="col_payable">دینے والی رقم</string>
+    <string name="col_date">تاریخ</string>
+    <string name="col_description">تفصیل</string>
+    <string name="col_paid_via">ادائیگی کا ذریعہ</string>
+    <string name="col_account">اکاؤنٹ</string>
+    <string name="col_type">قسم</string>
+    <string name="col_reference">تفصیل</string>
+    <string name="col_balance">بیلنس</string>
+
+    <!-- Filters & module foundation -->
+    <string name="filter_all">سب</string>
+    <string name="filter_with_balance">بقایا ادھار والے</string>
+    <string name="badge_foundation">ابتدائی</string>
+    <string name="module_planned_title">آئندہ آنے والی سہولیات</string>
+    <string name="module_search_hint">%1$s میں تلاش کریں…</string>
+    <string name="summary_products">%1$d اشیاء  •  اپنی مرضی کی اقسام اور اکائیاں</string>
+    <string name="summary_inventory">اسٹاک کی کل مالیت: %1$s</string>
+    <string name="summary_sales">%1$d بل  •  %2$s</string>
+    <string name="summary_customers">گاہکوں سے لینے والا ادھار: %1$s</string>
+    <string name="summary_purchases">کل خریداری آرڈرز: %1$s</string>
+    <string name="summary_suppliers">سپلائرز کو دینے والی رقم: %1$s</string>
+    <string name="summary_expenses">درج شدہ اخراجات: %1$s</string>
+    <string name="summary_financials">مجموعی بیلنس: %1$s</string>
+    <string name="summary_reports">خالص صورتحال (%1$s): %2$s</string>
+
+    <!-- Module subtitles -->
+    <string name="subtitle_dashboard">کاروبار کا خلاصہ، آمدنی، فوری بل اور اسٹاک الرٹ</string>
+    <string name="subtitle_products">نمبر، قسم، اکائی اور قیمت کے ساتھ اشیاء کی فہرست</string>
+    <string name="subtitle_inventory">موجودہ اسٹاک، کم مال کی حد اور کل مالیت</string>
+    <string name="subtitle_sales">بل، رسیدیں اور نقد یا ادھار ادائیگی</string>
+    <string name="subtitle_purchases">سپلائرز کے آرڈرز اور آنے والا اسٹاک</string>
+    <string name="subtitle_customers">گاہکوں کی فہرست اور ادھار کھاتہ</string>
+    <string name="subtitle_suppliers">سپلائرز کے نمبر، آرڈرز اور بقایا ادائیگیاں</string>
+    <string name="subtitle_expenses">کرایہ، بل، تنخواہیں اور روزمرہ اخراجات</string>
+    <string name="subtitle_financials">گلہ، بینک اور موبائل اکاؤنٹ کا بیلنس</string>
+    <string name="subtitle_reports">منافع، نقصان اور کاروباری رپورٹس</string>
+    <string name="subtitle_settings">کاروبار کی معلومات، زبان، کرنسی اور رنگ تبدیل کریں</string>
+
+    <!-- Module table titles & reports -->
+    <string name="table_products_title">اشیاء کی فہرست</string>
+    <string name="table_products_count">%1$d اشیاء</string>
+    <string name="table_inventory_title">اسٹاک کی صورتحال</string>
+    <string name="table_inventory_count">%1$d اشیاء زیر نگرانی</string>
+    <string name="table_sales_title">فروخت کے بل</string>
+    <string name="table_sales_count">%1$d بل</string>
+    <string name="table_customers_title">گاہک اور ادھار کھاتہ</string>
+    <string name="table_customers_count">%1$d گاہک</string>
+    <string name="table_purchases_title">خریداری کے آرڈرز</string>
+    <string name="table_purchases_count">%1$d آرڈرز</string>
+    <string name="table_suppliers_title">سپلائرز کی فہرست</string>
+    <string name="table_suppliers_count">%1$d سپلائرز</string>
+    <string name="table_expenses_title">کاروباری اخراجات</string>
+    <string name="table_expenses_count">%1$d اندراجات</string>
+    <string name="table_financials_title">نقد، بینک اور موبائل اکاؤنٹس</string>
+    <string name="table_financials_count">%1$d فعال اکاؤنٹس</string>
+    <string name="reports_snapshot_title">کاروباری خلاصہ (%1$s)</string>
+    <string name="reports_gross_revenue">کل آمدنی</string>
+    <string name="reports_operating_expenses">کاروباری اخراجات</string>
+    <string name="reports_net_cash">موجودہ نقد اور اکاؤنٹس</string>
+    <string name="reports_inventory_value">اسٹاک کی مالیت</string>
+    <string name="reports_receivables">گاہکوں سے لینے والی رقم</string>
+    <string name="reports_payables">سپلائرز کو دینے والی رقم</string>
+
+    <!-- Business Setup & Settings -->
+    <string name="business_setup_title">اپنا کاروبار شروع کریں</string>
+    <string name="business_setup_subtitle">اپنی زبان، دکان کی قسم، کرنسی اور رابطہ نمبر درج کریں۔ آپ یہ سب بعد میں سیٹنگز سے بدل سکتے ہیں۔</string>
+    <string name="business_setup_cta">محفوظ کریں اور ڈیش بورڈ کھولیں</string>
+    <string name="settings_title">کاروبار کی معلومات اور سیٹنگز</string>
+    <string name="settings_subtitle">زبان، کاروبار کی تفصیلات، کرنسی اور رنگ تبدیل کریں۔</string>
+    <string name="settings_profile_card_title">کاروبار کی تفصیلات</string>
+    <string name="settings_profile_card_subtitle">یہ تفصیلات آپ کے اس فون میں محفوظ رہیں گی اور ہر اسکرین پر نظر آئیں گی۔</string>
+    <string name="settings_save_cta">تبدیلیاں محفوظ کریں</string>
+    <string name="settings_dark_mode_title">رات کا موڈ (گہرا رنگ)</string>
+    <string name="settings_dark_mode_on">گہرا رنگ لگا ہوا ہے</string>
+    <string name="settings_dark_mode_off">ہلکا روشن رنگ لگا ہوا ہے</string>
+    <string name="settings_branding_title">ایپ کا نام: %1$s</string>
+    <string name="settings_branding_body">ایپ کا نام اور اردو و انگریزی زبانیں آسانی سے تبدیل کی جا سکتی ہیں۔</string>
+    <string name="owner_role_default">مالک</string>
+
+    <!-- Business Profile Form -->
+    <string name="field_owner_name">مالک کا نام *</string>
+    <string name="hint_owner_name">مالک کا پورا نام لکھیں</string>
+    <string name="field_business_name">دکان یا کاروبار کا نام *</string>
+    <string name="hint_business_name">اپنی دکان یا کاروبار کا نام لکھیں</string>
+    <string name="field_business_type">کاروبار کی قسم *</string>
+    <string name="field_currency">کرنسی *</string>
+    <string name="field_phone_optional">فون نمبر (اختیاری)</string>
+    <string name="hint_phone_optional">مثلاً 0300-0000000</string>
+    <string name="field_address_optional">دکان کا پتہ (اختیاری)</string>
+    <string name="hint_address_optional">گلی، بازار یا شہر</string>
+    <string name="error_owner_required">براہ کرم مالک کا نام لکھیں۔</string>
+    <string name="error_business_required">براہ کرم دکان یا کاروبار کا نام لکھیں۔</string>
+
+    <!-- Quick action dialogs -->
+    <string name="form_sale_title">نئی فروخت درج کریں</string>
+    <string name="form_sale_subtitle">%1$s کا بل لکھتے ہی اسٹاک، حساب اور ادھار کھاتہ خود بخود درست ہو جائے گا</string>
+    <string name="form_sale_product">چیز</string>
+    <string name="form_sale_customer">گاہک</string>
+    <string name="form_sale_qty">مقدار</string>
+    <string name="form_sale_left">%1$s (%2$d باقی)</string>
+    <string name="form_sale_method">ادائیگی کا طریقہ</string>
+    <string name="form_sale_total_credit">ادھار کھاتے میں شامل</string>
+    <string name="form_sale_total_due">کل بل کی رقم</string>
+    <string name="form_sale_save">فروخت محفوظ کریں</string>
+    <string name="form_sale_error_select">براہ کرم چیز اور گاہک منتخب کریں۔</string>
+
+    <string name="form_expense_title">خرچ درج کریں</string>
+    <string name="form_expense_subtitle">روزمرہ خرچ لکھیں تاکہ اصل منافع معلوم رہے</string>
+    <string name="form_expense_category">قسم</string>
+    <string name="form_expense_desc">تفصیل</string>
+    <string name="form_expense_desc_hint">مثلاً جنریٹر فیول یا مرمت</string>
+    <string name="form_expense_amount">رقم (%1$s)</string>
+    <string name="form_expense_paid_from">ادائیگی کہاں سے ہوئی</string>
+    <string name="form_expense_save">خرچ محفوظ کریں</string>
+    <string name="exp_cat_utilities">بلز (بجلی/پانی)</string>
+    <string name="exp_cat_rent">کرایہ</string>
+    <string name="exp_cat_salaries">تنخواہیں</string>
+    <string name="exp_cat_delivery">ڈیلیوری</string>
+    <string name="exp_cat_packaging">پیکنگ</string>
+    <string name="exp_cat_maintenance">مرمت</string>
+
+    <string name="form_product_title">نئی چیز شامل کریں</string>
+    <string name="form_product_subtitle">نمبر، قسم، اکائی اور %1$s قیمت کے ساتھ چیز شامل کریں</string>
+    <string name="form_product_name">چیز کا نام</string>
+    <string name="form_product_name_hint">مثلاً معیاری آئٹم</string>
+    <string name="form_product_sku">چیز کا نمبر (کوڈ)</string>
+    <string name="form_product_unit">اکائی</string>
+    <string name="form_product_unit_hint">عدد، ڈبہ، کلو</string>
+    <string name="form_product_category">قسم</string>
+    <string name="form_product_purchase_price">خرید قیمت (%1$s)</string>
+    <string name="form_product_sale_price">فروخت قیمت (%1$s)</string>
+    <string name="form_product_qty">مقدار</string>
+    <string name="form_product_reorder">کم مال کی حد</string>
+    <string name="form_product_save">چیز محفوظ کریں</string>
+    <string name="form_product_edit_title">چیز میں ترمیم کریں</string>
+    <string name="form_product_update">تبدیلیاں محفوظ کریں</string>
+    <string name="form_product_suggested_categories">تجویز کردہ اقسام</string>
+    <string name="form_product_suggested_units">تجویز کردہ اکائیاں</string>
+    <string name="unit_pcs">عدد</string>
+
+    <!-- Customer & Supplier CRUD dialogs -->
+    <string name="action_add_customer">گاہک شامل کریں</string>
+    <string name="action_add_supplier">سپلائر شامل کریں</string>
+    <string name="action_edit">ترمیم</string>
+    <string name="action_delete">حذف کریں</string>
+    <string name="action_actions">عمل</string>
+    <string name="walk_in_customer">عام گاہک (بغیر کھاتہ)</string>
+    <string name="form_sale_no_products">ابھی تک کوئی چیز شامل نہیں کی گئی۔ فروخت درج کرنے سے پہلے چیز شامل کریں۔</string>
+    <string name="form_sale_error_credit_customer">ادھار فروخت کے لیے محفوظ گاہک منتخب کریں۔</string>
+
+    <string name="form_customer_add_title">نیا گاہک شامل کریں</string>
+    <string name="form_customer_edit_title">گاہک میں ترمیم کریں</string>
+    <string name="form_customer_subtitle">رابطہ نمبر اور اختیاری ادھار بیلنس محفوظ کریں</string>
+    <string name="form_customer_name">گاہک کا نام *</string>
+    <string name="form_customer_name_hint">گاہک کا نام لکھیں</string>
+    <string name="form_customer_phone">فون نمبر (اختیاری)</string>
+    <string name="form_customer_city">علاقہ یا شہر (اختیاری)</string>
+    <string name="form_customer_balance">ابتدائی ادھار بیلنس (%1$s)</string>
+    <string name="form_customer_balance_edit">بقایا ادھار (%1$s)</string>
+    <string name="form_customer_save">گاہک محفوظ کریں</string>
+
+    <string name="form_supplier_add_title">نیا سپلائر شامل کریں</string>
+    <string name="form_supplier_edit_title">سپلائر میں ترمیم کریں</string>
+    <string name="form_supplier_subtitle">سپلائر کے رابطے، قسم اور دینے والی رقم درج کریں</string>
+    <string name="form_supplier_name">سپلائر کا نام *</string>
+    <string name="form_supplier_name_hint">سپلائر یا کمپنی کا نام لکھیں</string>
+    <string name="form_supplier_category">قسم</string>
+    <string name="form_supplier_phone">فون نمبر (اختیاری)</string>
+    <string name="form_supplier_city">علاقہ یا شہر (اختیاری)</string>
+    <string name="form_supplier_payable">دینے والی رقم (%1$s)</string>
+    <string name="form_supplier_save">سپلائر محفوظ کریں</string>
+
+    <string name="delete_confirm_title">ریکارڈ حذف کریں؟</string>
+    <string name="delete_confirm_body">کیا آپ \"%1$s\" کو اس فون سے مستقل حذف کرنا چاہتے ہیں؟</string>
+
+    <!-- Clean empty states -->
+    <string name="empty_products">ابھی تک کوئی چیز شامل نہیں کی گئی۔ اپنی فہرست شروع کرنے کے لیے نئی چیز شامل کریں۔</string>
+    <string name="empty_inventory">ابھی تک کوئی اسٹاک ریکارڈ نہیں ہے۔ اسٹاک دیکھنے کے لیے چیزیں شامل کریں۔</string>
+    <string name="empty_sales">ابھی تک کوئی فروخت درج نہیں ہوئی۔ پہلا بل درج کریں تاکہ آمدنی نظر آئے۔</string>
+    <string name="empty_customers">ابھی تک کوئی گاہک شامل نہیں کیا گیا۔ کھاتہ شروع کرنے کے لیے گاہک شامل کریں۔</string>
+    <string name="empty_suppliers">ابھی تک کوئی سپلائر شامل نہیں کیا گیا۔ سپلائر شامل کرنے کے لیے بٹن دبائیں۔</string>
+    <string name="empty_purchases">ابھی تک کوئی خریداری آرڈر درج نہیں ہوا۔</string>
+    <string name="empty_expenses">ابھی تک کوئی خرچ درج نہیں ہوا۔ اخراجات کا حساب رکھنے کے لیے خرچ درج کریں۔</string>
+    <string name="empty_accounts">ابھی کوئی لین دین درج نہیں ہوا۔ فروخت یا خرچ درج کرتے ہی نقد، بینک اور موبائل اکاؤنٹ کی رقم خود بخود نظر آئے گی۔</string>
+    <string name="empty_chart">اس مدت میں ابھی تک کوئی لین دین درج نہیں ہوا۔</string>
+    <string name="empty_search_generic">\"%1$s\" کے مطابق کوئی ریکارڈ نہیں ملا۔</string>
+    <string name="empty_filter_generic">منتخب فلٹر کے مطابق کوئی ریکارڈ نہیں ملا۔</string>
+    <string name="dashboard_no_revenue_yet">ابھی کوئی فروخت درج نہیں</string>
+
+    <!-- Validation & feedback messages -->
+    <string name="msg_owner_required">براہ کرم مالک کا نام لکھیں۔</string>
+    <string name="msg_business_required">براہ کرم دکان یا کاروبار کا نام لکھیں۔</string>
+    <string name="msg_profile_saved">کاروبار کی تفصیلات اس فون میں محفوظ ہو گئیں۔</string>
+    <string name="msg_profile_save_failed">کاروبار کی تفصیلات محفوظ نہ ہو سکیں۔</string>
+    <string name="msg_qty_min">مقدار کم از کم 1 ہونی چاہیے۔</string>
+    <string name="msg_select_valid_product">براہ کرم درست چیز منتخب کریں۔</string>
+    <string name="msg_insufficient_stock">اسٹاک میں صرف %1$s %2$s باقی ہیں۔</string>
+    <string name="msg_credit_customer_required">ادھار فروخت کے لیے گاہک منتخب کریں۔</string>
+    <string name="msg_sale_saved">فروخت کا بل %1$s محفوظ ہو گیا۔</string>
+    <string name="msg_sale_save_failed">فروخت محفوظ نہ ہو سکی۔</string>
+    <string name="msg_expense_desc_required">خرچ کی مختصر تفصیل لکھیں۔</string>
+    <string name="msg_amount_positive">رقم صفر سے زیادہ ہونی چاہیے۔</string>
+    <string name="msg_expense_saved">خرچ محفوظ ہو گیا۔</string>
+    <string name="msg_expense_save_failed">خرچ محفوظ نہ ہو سکا۔</string>
+    <string name="msg_product_name_required">چیز کا نام لکھنا ضروری ہے۔</string>
+    <string name="msg_sku_required">چیز کا نمبر (کوڈ) لکھنا ضروری ہے۔</string>
+    <string name="msg_valid_prices_required">خرید اور فروخت کی درست قیمت لکھیں۔</string>
+    <string name="msg_non_negative_stock">اسٹاک کی مقدار منفی نہیں ہو سکتی۔</string>
+    <string name="msg_product_not_found">یہ چیز نہیں ملی۔</string>
+    <string name="msg_product_deleted">چیز حذف کر دی گئی۔</string>
+    <string name="msg_product_save_failed">چیز محفوظ نہ ہو سکی۔</string>
+    <string name="msg_customer_name_required">گاہک کا نام لکھنا ضروری ہے۔</string>
+    <string name="msg_balance_non_negative">بیلنس منفی نہیں ہو سکتا۔</string>
+    <string name="msg_customer_not_found">یہ گاہک نہیں ملا۔</string>
+    <string name="msg_customer_deleted">گاہک حذف کر دیا گیا۔</string>
+    <string name="msg_customer_save_failed">گاہک محفوظ نہ ہو سکا۔</string>
+    <string name="msg_supplier_name_required">سپلائر کا نام لکھنا ضروری ہے۔</string>
+    <string name="msg_payable_non_negative">دینے والی رقم منفی نہیں ہو سکتی۔</string>
+    <string name="msg_supplier_not_found">یہ سپلائر نہیں ملا۔</string>
+    <string name="msg_supplier_deleted">سپلائر حذف کر دیا گیا۔</string>
+    <string name="msg_supplier_save_failed">سپلائر محفوظ نہ ہو سکا۔</string>
+    <string name="msg_delete_failed">ریکارڈ حذف نہ ہو سکا۔</string>
+    <string name="msg_item_added">%1$s شامل کر دیا گیا۔</string>
+    <string name="msg_item_updated">%1$s کی تفصیل محفوظ ہو گئی۔</string>
+
+    <!-- Record Customer Payment (Udhaar Received) -->
+    <string name="action_ok">ٹھیک ہے</string>
+    <string name="action_record_payment">ادھار وصولی</string>
+    <string name="col_note">تفصیل</string>
+    <string name="table_customer_payments_title">ادھار وصولی کی تاریخ</string>
+    <string name="table_customer_payments_count">%1$d وصولیاں درج ہیں</string>
+    <string name="empty_customer_payments">ابھی تک کوئی ادھار وصولی درج نہیں ہوئی۔ ادھار والے گاہک کے سامنے ادائیگی کا بٹن دبا کر رقم درج کریں۔</string>
+    <string name="form_payment_title">ادھار وصولی درج کریں</string>
+    <string name="form_payment_subtitle">%1$s سے وصول ہونے والی رقم درج کریں</string>
+    <string name="form_payment_outstanding">موجودہ بقایا ادھار</string>
+    <string name="form_payment_amount">وصول شدہ رقم (%1$s) *</string>
+    <string name="form_payment_full_balance">مکمل رقم: %1$s</string>
+    <string name="form_payment_method">رقم کس اکاؤنٹ میں آئی؟</string>
+    <string name="form_payment_date">وصولی کی تاریخ</string>
+    <string name="form_payment_note">نوٹ (اختیاری)</string>
+    <string name="form_payment_note_hint">مثلاً رسید نمبر یا قسط کی تفصیل</string>
+    <string name="form_payment_save">وصولی محفوظ کریں</string>
+    <string name="msg_payment_received">%1$s سے ادائیگی وصول ہو گئی۔</string>
+    <string name="msg_payment_invalid_amount">براہ کرم درست عددی رقم لکھیں۔</string>
+    <string name="msg_payment_amount_positive">وصول شدہ رقم صفر سے زیادہ ہونی چاہیے۔</string>
+    <string name="msg_payment_invalid_account">براہ کرم نقد، بینک یا موبائل اکاؤنٹ منتخب کریں۔</string>
+    <string name="msg_payment_invalid_date">براہ کرم درست تاریخ منتخب کریں۔</string>
+    <string name="msg_payment_no_balance">اس گاہک کے ذمے کوئی ادھار باقی نہیں ہے۔</string>
+    <string name="msg_payment_exceeds_balance">وصول شدہ رقم بقایا ادھار سے زیادہ نہیں ہو سکتی۔</string>
+    <string name="msg_payment_save_failed">وصولی محفوظ نہ ہو سکی۔ کسی بیلنس میں تبدیلی نہیں ہوئی۔</string>
+
+    <!-- System account type labels -->
+    <string name="account_type_till">گلے کا نقد</string>
+    <string name="account_type_bank">بینک اکاؤنٹ</string>
+    <string name="account_type_wallet">موبائل اکاؤنٹ</string>
+    <string name="account_ref_cash">نقد</string>
+    <string name="account_ref_bank">بینک</string>
+    <string name="account_ref_wallet">موبائل</string>
+
+    <!-- Planned module capability lists -->
+    <string-array name="planned_products">
+        <item>بارکوڈ اسکین کر کے چیز ڈھونڈنا</item>
+        <item>ایک ساتھ قیمتوں میں تبدیلی اور اضافی معلومات</item>
+        <item>اشیاء کی اقسام اور اکائیوں کی تبدیلی</item>
+        <item>چیزوں کی تصاویر شامل کرنا</item>
+    </string-array>
+    <string-array name="planned_inventory">
+        <item>اسٹاک آنے اور جانے کا مکمل ریکارڈ</item>
+        <item>بیچ، سیریل یا ایکسپائری تاریخ کا حساب</item>
+        <item>کم اسٹاک پر دوبارہ آرڈر کے مسودے</item>
+        <item>گنتی کے بعد اسٹاک کی تصدیق</item>
+    </string-array>
+    <string-array name="planned_sales">
+        <item>ایک بل میں کئی اشیاء شامل کرنے والا کاؤنٹر</item>
+        <item>رعایت، ٹیکس اور جزوی ادائیگی</item>
+        <item>رسید پرنٹ کرنا اور واٹس ایپ پر بھیجنا</item>
+        <item>واپسی اور رقم واپسی کا ریکارڈ</item>
+    </string-array>
+    <string-array name="planned_purchases">
+        <item>آرڈر کے تمام مراحل (مسودہ ← موصول ← ادا شدہ)</item>
+        <item>اوسط خرید قیمت خود بخود درست ہونا</item>
+        <item>سپلائر بل کی تصویر محفوظ کرنا</item>
+        <item>جزوی سامان وصول کرنے کی سہولت</item>
+    </string-array>
+    <string-array name="planned_customers">
+        <item>ہر گاہک کا الگ کھاتہ اور تفصیل</item>
+        <item>ادھار وصولی کے یاد دہانی پیغامات</item>
+        <item>ادھار حد کا الرٹ</item>
+        <item>پرچون اور ہول سیل ریٹس</item>
+    </string-array>
+    <string-array name="planned_suppliers">
+        <item>سپلائر ادائیگی کھاتہ</item>
+        <item>ادائیگی کی تاریخیں اور یاد دہانی</item>
+        <item>بہترین قیمت والے سپلائر کا موازنہ</item>
+        <item>سامان واپسی کی پرچیاں</item>
+    </string-array>
+    <string-array name="planned_expenses">
+        <item>ہر مہینے کے بل اور کرائے کا خودکار اندراج</item>
+        <item>خرچے کی رسید کی تصویر</item>
+        <item>ہر مد کا ماہانہ بجٹ</item>
+        <item>پچھلے مہینے سے موازنہ</item>
+    </string-array>
+    <string-array name="planned_financials">
+        <item>ایک اکاؤنٹ سے دوسرے میں رقم منتقل کرنا</item>
+        <item>روزانہ شام کو گلے کا حساب</item>
+        <item>نفع و نقصان کی مکمل تفصیل</item>
+        <item>لینے اور دینے والی رقموں کی تاریخیں</item>
+    </string-array>
+    <string-array name="planned_reports">
+        <item>رپورٹ محفوظ کریں اور پرنٹ کریں</item>
+        <item>زیادہ اور کم بکنے والی اشیاء کی فہرست</item>
+        <item>ماہانہ ٹیکس اور فروخت کا خلاصہ</item>
+        <item>اپنی مرضی کی تاریخوں کا موازنہ</item>
+    </string-array>
+    <!-- Yearly Hisaab & Complete Accounting Workflows -->
+    <string name="yh_title">سالانہ حساب</string>
+    <string name="yh_subtitle">سالانہ نفع و نقصان، مکمل کھاتہ اور اکاؤنٹ کا حساب</string>
+    <string name="yh_export_pdf">PDF</string>
+    <string name="yh_export_excel">Excel</string>
+    <string name="yh_export_success">رپورٹ کامیابی سے محفوظ ہو گئی۔</string>
+    <string name="yh_export_failed">رپورٹ محفوظ نہیں ہو سکی۔</string>
+    <string name="yh_period_year">پورا سال</string>
+    <string name="yh_period_month">مہینہ</string>
+    <string name="yh_period_custom">تاریخ منتخب کریں</string>
+    <string name="yh_all_months">پورا سال</string>
+    <string name="yh_tab_pnl">نفع و نقصان</string>
+    <string name="yh_tab_monthly">ماہانہ</string>
+    <string name="yh_tab_accounts">اکاؤنٹس</string>
+    <string name="yh_tab_ledger">مکمل کھاتہ</string>
+    <string name="yh_gross_sales">کل فروخت</string>
+    <string name="yh_sales_discounts">منفی: رعایت</string>
+    <string name="yh_sales_returns">منفی: مال واپسی</string>
+    <string name="yh_net_revenue">خالص فروخت</string>
+    <string name="yh_cogs">منفی: بیچے گئے مال کی لاگت</string>
+    <string name="yh_gross_profit">مجموعی نفع</string>
+    <string name="yh_operating_expenses">منفی: دکان کے عام اخراجات</string>
+    <string name="yh_operating_profit">کاروباری نفع</string>
+    <string name="yh_other_income">جمع: دیگر آمدنی</string>
+    <string name="yh_non_operating_expenses">منفی: دیگر اخراجات</string>
+    <string name="yh_net_profit">خالص نفع / (نقصان)</string>
+    <string name="yh_unknown_cost_warning">پرانی %1$d فروخت کی اصل خرید قیمت معلوم نہیں، اس لیے اسے لاگت میں شامل نہیں کیا گیا۔</string>
+    <string name="yh_cashflow_notes_title">نقد اور کھاتے کی دیگر سرگرمیاں</string>
+    <string name="yh_customer_payments_note">گاہکوں سے وصول ادھار</string>
+    <string name="yh_supplier_payments_note">سپلائرز کو کی گئی ادائیگیاں</string>
+    <string name="yh_owner_investments">مالک کی سرمایہ کاری</string>
+    <string name="yh_owner_withdrawals">مالک کی ذاتی نکلوائی</string>
+    <string name="yh_inventory_on_hand">موجودہ اسٹاک کی مالیت</string>
+    <string name="yh_receivables">گاہکوں کے ذمے واجب الادا</string>
+    <string name="yh_payables">سپلائرز کے ذمے واجب الادا</string>
+    <string name="yh_monthly_chart_title">ماہانہ فروخت بمقابلہ خالص نفع (%1$s)</string>
+    <string name="yh_monthly_empty">%1$s میں ابھی کوئی اندراج نہیں ہوا۔</string>
+    <string name="yh_col_month">مہینہ</string>
+    <string name="yh_col_revenue">فروخت</string>
+    <string name="yh_col_cogs">لاگت</string>
+    <string name="yh_col_net">خالص</string>
+    <string name="yh_accounts_empty">ابھی کسی اکاؤنٹ میں لین دین نہیں ہوا۔</string>
+    <string name="yh_opening_bal">ابتدائی</string>
+    <string name="yh_inflows">آمد</string>
+    <string name="yh_outflows">ادائیگی</string>
+    <string name="yh_closing_bal">اختتامی</string>
+    <string name="yh_recorded_bal">درج بیلنس</string>
+    <string name="yh_variance">فرق</string>
+    <string name="yh_ledger_empty">اس مدت میں کوئی اندراج نہیں ملا۔</string>
+    <string name="yh_ledger_count">%1$d اندراجات</string>
+    <string name="yh_pick_range">تاریخ چنیں</string>
+    <string name="yh_custom_range_apply">لاگو کریں</string>
+    <string name="yh_non_cash_credit">ادھار</string>
+
+    <string name="ledger_type_sale">فروخت</string>
+    <string name="ledger_type_sales_return">واپسی</string>
+    <string name="ledger_type_customer_payment">ادھار وصولی</string>
+    <string name="ledger_type_purchase">خریداری</string>
+    <string name="ledger_type_supplier_payment">سپلائر ادائیگی</string>
+    <string name="ledger_type_expense">خرچہ</string>
+    <string name="ledger_type_other_income">دیگر آمدنی</string>
+    <string name="ledger_type_opening_balance">ابتدائی بیلنس</string>
+    <string name="ledger_type_owner_investment">سرمایہ کاری</string>
+    <string name="ledger_type_owner_withdrawal">ذاتی نکلوائی</string>
+    <string name="ledger_type_account_transfer">منتقلی</string>
+    <string name="ledger_type_adjustment">درستگی</string>
+
+    <string name="action_new_purchase">نئی خریداری</string>
+    <string name="action_receive_stock">وصول کریں</string>
+    <string name="action_pay_supplier">ادائیگی کریں</string>
+    <string name="action_return_sale">واپسی</string>
+    <string name="action_other_income">دیگر آمدنی</string>
+    <string name="action_account_entry">اکاؤنٹ اندراج</string>
+
+    <string name="form_sale_discount">رعایت (%1$s)</string>
+    <string name="form_sale_subtotal">ذیلی کل</string>
+    <string name="form_expense_operating">دکان کا عام خرچہ</string>
+    <string name="form_expense_non_operating">دیگر خرچہ</string>
+
+    <string name="form_purchase_title">نئی خریداری درج کریں</string>
+    <string name="form_purchase_subtitle">سامان وصول ہونے پر اسٹاک اور اوسط خرید قیمت اپ ڈیٹ ہوگی</string>
+    <string name="form_purchase_supplier">سپلائر (اختیاری)</string>
+    <string name="form_purchase_direct">براہِ راست خریداری</string>
+    <string name="form_purchase_unit_cost">فی عدد خرید قیمت (%1$s)</string>
+    <string name="form_purchase_received_now">سامان ابھی وصول ہو گیا</string>
+    <string name="form_purchase_avg_preview">نئی اوسط قیمت: %1$s / %2$s</string>
+    <string name="form_purchase_save">خریداری محفوظ کریں</string>
+
+    <string name="form_receive_title">خریداری وصول کریں %1$s</string>
+    <string name="form_receive_subtitle">وصول شدہ مال اسٹاک میں شامل کریں اور اوسط لاگت درست کریں</string>
+    <string name="form_receive_save">وصولی کی تصدیق کریں</string>
+
+    <string name="form_supplier_payment_title">سپلائر کو ادائیگی</string>
+    <string name="form_supplier_payment_subtitle">واجب الادا رقم: %1$s</string>
+    <string name="form_supplier_payment_save">ادائیگی محفوظ کریں</string>
+
+    <string name="form_return_title">فروخت واپسی (%1$s)</string>
+    <string name="form_return_subtitle">فروخت شدہ %1$d × %2$s</string>
+    <string name="form_return_qty">واپسی کی تعداد</string>
+    <string name="form_return_refund">واپس رقم (%1$s)</string>
+    <string name="form_return_restock">مال دوبارہ اسٹاک میں شامل کریں</string>
+    <string name="form_return_reason">وجہ (اختیاری)</string>
+    <string name="form_return_method">واپسی کا طریقہ</string>
+    <string name="form_return_save">واپسی محفوظ کریں</string>
+
+    <string name="form_income_title">دیگر آمدنی درج کریں</string>
+    <string name="form_income_subtitle">کمیشن، ردی، کرایہ یا دیگر متفرق آمدنی</string>
+    <string name="form_income_category">قسم</string>
+    <string name="form_income_desc">تفصیل</string>
+    <string name="form_income_save">آمدنی محفوظ کریں</string>
+
+    <string name="form_account_tx_title">اکاؤنٹ اندراج</string>
+    <string name="form_account_tx_subtitle">ابتدائی بیلنس، سرمایہ کاری، ذاتی نکلوائی، منتقلی یا درستگی</string>
+    <string name="form_account_tx_type">اندراج کی قسم</string>
+    <string name="form_account_tx_from">اس اکاؤنٹ سے</string>
+    <string name="form_account_tx_to">اس اکاؤنٹ میں</string>
+    <string name="form_account_tx_adj_add">اضافہ (+)</string>
+    <string name="form_account_tx_adj_sub">کمی (-)</string>
+    <string name="form_account_tx_save">اندراج محفوظ کریں</string>
+
+    <string name="table_supplier_payments_title">سپلائر ادائیگی کا ریکارڈ</string>
+    <string name="table_supplier_payments_count">%1$d ادائیگیاں</string>
+    <string name="empty_supplier_payments">ابھی سپلائر کو کوئی ادائیگی درج نہیں ہوئی۔</string>
+    <string name="table_other_income_title">دیگر آمدنی</string>
+    <string name="table_other_income_count">%1$d اندراجات</string>
+    <string name="empty_other_income">ابھی کوئی دیگر آمدنی درج نہیں ہوئی۔</string>
+    <string name="table_account_tx_title">رقوم کی منتقلی اور مالک کے اندراجات</string>
+    <string name="table_account_tx_count">%1$d اندراجات</string>
+    <string name="empty_account_tx">ابھی کوئی منتقلی یا مالک کا اندراج نہیں ہوا۔</string>
+    <string name="table_sales_returns_title">فروخت واپسی اور رقم واپسی</string>
+    <string name="table_sales_returns_count">%1$d واپسیاں</string>
+    <string name="empty_sales_returns">ابھی کوئی مال واپسی درج نہیں ہوئی۔</string>
+    <string name="expense_badge_op">عام خرچہ</string>
+    <string name="expense_badge_non_op">دیگر</string>
+
+    <string name="msg_discount_negative">رعایت منفی نہیں ہو سکتی۔</string>
+    <string name="msg_discount_exceeds">رعایت بل کی کل رقم سے زیادہ نہیں ہو سکتی۔</string>
+    <string name="msg_valid_date">براہِ کرم درست تاریخ منتخب کریں۔</string>
+    <string name="msg_valid_received_date">براہِ کرم وصولی کی درست تاریخ منتخب کریں۔</string>
+    <string name="msg_purchase_cost_negative">خریداری کی قیمت منفی نہیں ہو سکتی۔</string>
+    <string name="msg_purchase_credit_supplier">ادھار خریداری کے لیے سپلائر منتخب کریں۔</string>
+    <string name="msg_purchase_saved">خریداری %1$s محفوظ ہو گئی۔</string>
+    <string name="msg_purchase_received">خریداری %1$s موصول ہو گئی۔</string>
+    <string name="msg_purchase_not_found">خریداری کا آرڈر نہیں ملا۔</string>
+    <string name="msg_purchase_already_received">یہ خریداری پہلے ہی وصول کی جا چکی ہے۔</string>
+    <string name="msg_purchase_save_failed">خریداری محفوظ نہیں ہو سکی۔ اسٹاک یا بیلنس میں کوئی تبدیلی نہیں کی گئی۔</string>
+    <string name="msg_receive_save_failed">وصولی محفوظ نہیں ہو سکی۔ اسٹاک میں کوئی تبدیلی نہیں کی گئی۔</string>
+    <string name="msg_supplier_no_payable">اس سپلائر پر کوئی واجب الادا رقم نہیں ہے۔</string>
+    <string name="msg_supplier_overpay">ادائیگی واجب الادا رقم سے زیادہ نہیں ہو سکتی۔</string>
+    <string name="msg_supplier_paid">%1$s کو ادائیگی محفوظ ہو گئی۔</string>
+    <string name="msg_supplier_pay_failed">سپلائر ادائیگی محفوظ نہیں ہو سکی۔ بیلنس تبدیل نہیں ہوا۔</string>
+    <string name="msg_return_saved">%1$s کی واپسی محفوظ ہو گئی۔</string>
+    <string name="msg_return_save_failed">واپسی محفوظ نہیں ہو سکی۔ اسٹاک یا بیلنس تبدیل نہیں ہوا۔</string>
+    <string name="msg_return_sale_missing">فروخت کا ریکارڈ نہیں ملا۔</string>
+    <string name="msg_return_qty_exceeded">اس بل سے صرف %1$s عدد واپس کیے جا سکتے ہیں۔</string>
+    <string name="msg_return_refund_negative">واپسی کی رقم منفی نہیں ہو سکتی۔</string>
+    <string name="msg_return_refund_exceeds">واپسی کی رقم اصل بل سے زیادہ نہیں ہو سکتی۔</string>
+    <string name="msg_return_credit_customer">ادھار واپسی کے لیے گاہک کا کھاتہ ضروری ہے۔</string>
+    <string name="msg_income_desc_required">آمدنی کی مختصر تفصیل لکھیں۔</string>
+    <string name="msg_income_saved">دیگر آمدنی محفوظ ہو گئی۔</string>
+    <string name="msg_income_save_failed">آمدنی محفوظ نہیں ہو سکی۔ بیلنس تبدیل نہیں ہوا۔</string>
+    <string name="msg_account_tx_saved">اکاؤنٹ اندراج محفوظ ہو گیا۔</string>
+    <string name="msg_account_tx_failed">اکاؤنٹ اندراج محفوظ نہیں ہو سکا۔ بیلنس تبدیل نہیں ہوا۔</string>
+    <string name="msg_account_dest_required">رقم جمع کرنے والا اکاؤنٹ منتخب کریں۔</string>
+    <string name="msg_account_src_required">رقم نکلوانے والا اکاؤنٹ منتخب کریں۔</string>
+    <string name="msg_account_both_required">دونوں اکاؤنٹس منتخب کریں۔</string>
+    <string name="msg_account_same">دونوں اکاؤنٹس مختلف ہونے چاہئیں۔</string>
+    <string name="msg_account_one_required">اضافے یا کمی کے لیے ایک اکاؤنٹ منتخب کریں۔</string>
+</resources>

@@ -1,0 +1,637 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Single source of truth for the configurable visible app name -->
+    <string name="app_name">Dukaan Dost</string>
+    <string name="brand_tagline">Business &amp; Shop Management</string>
+    <string name="brand_subtitle">Smart Business OS</string>
+    <string name="my_business_fallback">My Business</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_products">Products</string>
+    <string name="nav_inventory">Inventory</string>
+    <string name="nav_sales">Sales</string>
+    <string name="nav_customers">Customers</string>
+    <string name="nav_purchases">Purchases</string>
+    <string name="nav_suppliers">Suppliers</string>
+    <string name="nav_expenses">Expenses</string>
+    <string name="nav_financials">Financials</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Navigation groups -->
+    <string name="group_overview">Overview</string>
+    <string name="group_catalog">Catalog &amp; Stock</string>
+    <string name="group_transactions">Operations</string>
+    <string name="group_finance">Finance &amp; Analytics</string>
+
+    <!-- Global actions & accessibility -->
+    <string name="action_quick_sale">New Sale</string>
+    <string name="action_quick_sale_short">Sale</string>
+    <string name="action_add_expense">Log Expense</string>
+    <string name="action_add_product">Add Product</string>
+    <string name="action_customers">Customers</string>
+    <string name="action_search">Search records…</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_open_menu">Open navigation menu</string>
+    <string name="action_open_settings">Open settings</string>
+    <string name="action_close_dialog">Close</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_saving">Saving…</string>
+    <string name="action_details">Details</string>
+    <string name="action_all_sales">All Sales</string>
+    <string name="action_inventory">Inventory</string>
+    <string name="action_switch_light">Switch to light mode</string>
+    <string name="action_switch_dark">Switch to dark mode</string>
+    <string name="action_decrease_qty">Decrease quantity</string>
+    <string name="action_increase_qty">Increase quantity</string>
+    <string name="currency_code">PKR</string>
+
+    <!-- Language selector -->
+    <string name="language_label">Language</string>
+    <string name="language_english">English</string>
+    <string name="language_urdu">اردو</string>
+    <string name="language_setting_title">App Language</string>
+    <string name="language_setting_subtitle">Switch instantly between English and Urdu (Right-to-Left).</string>
+
+    <!-- Business types -->
+    <string name="type_grocery">Grocery</string>
+    <string name="type_general_store">General Store</string>
+    <string name="type_clothing">Clothing</string>
+    <string name="type_electronics">Electronics</string>
+    <string name="type_stationery">Stationery</string>
+    <string name="type_wholesale">Wholesale</string>
+    <string name="type_other">Other</string>
+
+    <!-- Time ranges -->
+    <string name="range_today">Today</string>
+    <string name="range_week">7 Days</string>
+    <string name="range_month">30 Days</string>
+
+    <!-- Payment methods -->
+    <string name="method_cash">Cash</string>
+    <string name="method_jazzcash">JazzCash</string>
+    <string name="method_easypaisa">EasyPaisa</string>
+    <string name="method_bank">Bank</string>
+    <string name="method_khata">Credit (Udhaar)</string>
+
+    <!-- Payment & stock statuses -->
+    <string name="status_paid">Paid</string>
+    <string name="status_partial">Partial</string>
+    <string name="status_credit">Credit</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_received">Received</string>
+    <string name="status_in_stock">In Stock</string>
+    <string name="status_low_stock">Low Stock</string>
+    <string name="status_out_of_stock">Out of Stock</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting_named">Welcome back, %1$s</string>
+    <string name="dashboard_greeting_plain">Welcome back</string>
+    <string name="dashboard_revenue_title">Revenue (%1$s)</string>
+    <string name="dashboard_invoices_count">%1$d recorded invoices</string>
+    <string name="dashboard_profit_title">Estimated Net Profit</string>
+    <string name="dashboard_expenses_inline">Expenses: %1$s</string>
+    <string name="dashboard_margin_badge">%1$s%% margin</string>
+    <string name="dashboard_cash_title">Cash &amp; Digital Wallets</string>
+    <string name="dashboard_accounts_count">%1$d active accounts</string>
+    <string name="dashboard_credit_title">Customer Credit Due</string>
+    <string name="dashboard_credit_accounts">%1$d credit accounts</string>
+    <string name="dashboard_stock_alerts_badge">%1$d stock alerts</string>
+    <string name="dashboard_stock_healthy">Healthy</string>
+    <string name="dashboard_cashflow_title">Cashflow Overview</string>
+    <string name="dashboard_cashflow_subtitle">Sales vs operating expenses (%1$s)</string>
+    <string name="dashboard_chart_sales">Sales (%1$s)</string>
+    <string name="dashboard_chart_expenses">Expenses (%1$s)</string>
+    <string name="dashboard_recent_title">Recent Transactions</string>
+    <string name="dashboard_recent_subtitle">Search live invoices, customers, items, or payment methods</string>
+    <string name="dashboard_search_placeholder">Search invoice #, customer, item, or payment method…</string>
+    <string name="dashboard_sales_ledger_title">Sales Ledger</string>
+    <string name="dashboard_sales_ledger_subtitle">%1$d showing  •  Inventory value %2$s</string>
+    <string name="dashboard_sales_empty">No sales match \"%1$s\".</string>
+    <string name="dashboard_wallets_title">Cash &amp; Wallets</string>
+    <string name="dashboard_wallets_total">Total %1$s</string>
+    <string name="dashboard_reorder_title">Reorder Alerts (%1$d)</string>
+    <string name="dashboard_reorder_subtitle">Items at or below reorder threshold</string>
+    <string name="dashboard_reorder_warning_cd">Low stock warning</string>
+    <string name="dashboard_reorder_item_meta">%1$s  •  %2$d %3$s left (min %4$d)</string>
+    <string name="chart_axis_zero">0</string>
+    <string name="chart_empty_hint">Record a sale or expense to see trends here.</string>
+    <string name="chart_day_mon">Mon</string>
+    <string name="chart_day_tue">Tue</string>
+    <string name="chart_day_wed">Wed</string>
+    <string name="chart_day_thu">Thu</string>
+    <string name="chart_day_fri">Fri</string>
+    <string name="chart_day_sat">Sat</string>
+    <string name="chart_day_sun">Sun</string>
+    <string name="chart_week_label">W%1$s</string>
+
+    <!-- Common table headers & messages -->
+    <string name="empty_records">No matching records found.</string>
+    <string name="col_invoice">Invoice</string>
+    <string name="col_customer">Customer</string>
+    <string name="col_item">Item</string>
+    <string name="col_method">Method</string>
+    <string name="col_status">Status</string>
+    <string name="col_amount">Amount</string>
+    <string name="col_sku">SKU</string>
+    <string name="col_product">Product</string>
+    <string name="col_category">Category</string>
+    <string name="col_unit">Unit</string>
+    <string name="col_purchase_price">Purchase Price</string>
+    <string name="col_sale_price">Sale Price</string>
+    <string name="col_quantity">Quantity</string>
+    <string name="col_reorder_level">Reorder Level</string>
+    <string name="col_value">Value</string>
+    <string name="col_phone">Phone</string>
+    <string name="col_location">Location</string>
+    <string name="col_lifetime">Lifetime</string>
+    <string name="col_balance_due">Balance Due</string>
+    <string name="col_po_no">PO #</string>
+    <string name="col_supplier">Supplier</string>
+    <string name="col_items">Items</string>
+    <string name="col_orders">Orders</string>
+    <string name="col_payable">Payable</string>
+    <string name="col_date">Date</string>
+    <string name="col_description">Description</string>
+    <string name="col_paid_via">Paid Via</string>
+    <string name="col_account">Account</string>
+    <string name="col_type">Type</string>
+    <string name="col_reference">Reference</string>
+    <string name="col_balance">Balance</string>
+
+    <!-- Filters & module foundation -->
+    <string name="filter_all">All</string>
+    <string name="filter_with_balance">With Balance</string>
+    <string name="badge_foundation">Foundation</string>
+    <string name="module_planned_title">Planned for Full Module Build</string>
+    <string name="module_search_hint">Search %1$s…</string>
+    <string name="summary_products">%1$d SKUs  •  Flexible categories &amp; units</string>
+    <string name="summary_inventory">Stock Value: %1$s</string>
+    <string name="summary_sales">%1$d Invoices  •  %2$s</string>
+    <string name="summary_customers">Credit Receivable: %1$s</string>
+    <string name="summary_purchases">Purchase Orders Total: %1$s</string>
+    <string name="summary_suppliers">Payables Due: %1$s</string>
+    <string name="summary_expenses">Recorded Expenses: %1$s</string>
+    <string name="summary_financials">Combined Balances: %1$s</string>
+    <string name="summary_reports">Net Position (%1$s): %2$s</string>
+
+    <!-- Module subtitles -->
+    <string name="subtitle_dashboard">Business overview, cashflow, quick billing &amp; stock alerts</string>
+    <string name="subtitle_products">Flexible product catalog with SKU, categories, units &amp; pricing</string>
+    <string name="subtitle_inventory">Live stock quantities, reorder thresholds &amp; valuation</string>
+    <string name="subtitle_sales">Invoices, receipts &amp; multi-method payments</string>
+    <string name="subtitle_purchases">Supplier purchase orders &amp; incoming stock receipts</string>
+    <string name="subtitle_customers">Customer directory &amp; credit ledger receivables</string>
+    <string name="subtitle_suppliers">Vendor contacts, order history &amp; payable balances</string>
+    <string name="subtitle_expenses">Operating costs across rent, utilities, salaries &amp; logistics</string>
+    <string name="subtitle_financials">Cash drawer, bank &amp; digital wallet balances</string>
+    <string name="subtitle_reports">Executive summaries, margins &amp; exportable business insights</string>
+    <string name="subtitle_settings">Manage business profile, language, currency &amp; app appearance</string>
+
+    <!-- Module table titles & reports -->
+    <string name="table_products_title">Product Catalog</string>
+    <string name="table_products_count">%1$d products</string>
+    <string name="table_inventory_title">Stock Levels</string>
+    <string name="table_inventory_count">%1$d SKUs tracked</string>
+    <string name="table_sales_title">Sales Invoices</string>
+    <string name="table_sales_count">%1$d invoices</string>
+    <string name="table_customers_title">Customers &amp; Credit Ledger</string>
+    <string name="table_customers_count">%1$d customer profiles</string>
+    <string name="table_purchases_title">Purchase Orders</string>
+    <string name="table_purchases_count">%1$d supplier orders</string>
+    <string name="table_suppliers_title">Suppliers Directory</string>
+    <string name="table_suppliers_count">%1$d suppliers</string>
+    <string name="table_expenses_title">Operating Expenses</string>
+    <string name="table_expenses_count">%1$d entries</string>
+    <string name="table_financials_title">Cash, Bank &amp; Digital Wallets</string>
+    <string name="table_financials_count">%1$d active accounts</string>
+    <string name="reports_snapshot_title">Executive Snapshot (%1$s)</string>
+    <string name="reports_gross_revenue">Gross Revenue</string>
+    <string name="reports_operating_expenses">Operating Expenses</string>
+    <string name="reports_net_cash">Net Cash &amp; Wallets</string>
+    <string name="reports_inventory_value">Inventory Valuation</string>
+    <string name="reports_receivables">Customer Receivables</string>
+    <string name="reports_payables">Supplier Payables</string>
+
+    <!-- Business Setup & Settings -->
+    <string name="business_setup_title">Set up your business</string>
+    <string name="business_setup_subtitle">Customize your workspace for your language, shop type, currency, and contact details. You can edit these anytime in Settings.</string>
+    <string name="business_setup_cta">Save &amp; Open Dashboard</string>
+    <string name="settings_title">Business Profile &amp; Settings</string>
+    <string name="settings_subtitle">Manage your language, business details, currency, and display preferences.</string>
+    <string name="settings_profile_card_title">Business Profile</string>
+    <string name="settings_profile_card_subtitle">Saved on this device and immediately reflected across all screens.</string>
+    <string name="settings_save_cta">Save Changes</string>
+    <string name="settings_dark_mode_title">Dark Mode</string>
+    <string name="settings_dark_mode_on">Dark emerald theme active</string>
+    <string name="settings_dark_mode_off">Light clean theme active</string>
+    <string name="settings_branding_title">Application Branding: %1$s</string>
+    <string name="settings_branding_body">Visible app name and translations are managed centrally via Android string resources (en / ur) with full Right-to-Left support.</string>
+    <string name="owner_role_default">Owner</string>
+
+    <!-- Business Profile Form -->
+    <string name="field_owner_name">Owner Name *</string>
+    <string name="hint_owner_name">Enter owner\'s full name</string>
+    <string name="field_business_name">Business / Shop Name *</string>
+    <string name="hint_business_name">Enter your business or shop name</string>
+    <string name="field_business_type">Business Type *</string>
+    <string name="field_currency">Currency *</string>
+    <string name="field_phone_optional">Phone Number (Optional)</string>
+    <string name="hint_phone_optional">e.g. +92 300 0000000</string>
+    <string name="field_address_optional">Business Address (Optional)</string>
+    <string name="hint_address_optional">Street, market, or city</string>
+    <string name="error_owner_required">Please enter the owner name.</string>
+    <string name="error_business_required">Please enter the business or shop name.</string>
+
+    <!-- Quick action dialogs -->
+    <string name="form_sale_title">Record Quick Sale</string>
+    <string name="form_sale_subtitle">Instant %1$s invoice updates stock, dashboard &amp; credit ledger</string>
+    <string name="form_sale_product">Product</string>
+    <string name="form_sale_customer">Customer</string>
+    <string name="form_sale_qty">Quantity</string>
+    <string name="form_sale_left">%1$s (%2$d left)</string>
+    <string name="form_sale_method">Payment Method</string>
+    <string name="form_sale_total_credit">Added to Credit (Udhaar)</string>
+    <string name="form_sale_total_due">Total Receivable</string>
+    <string name="form_sale_save">Save Sale</string>
+    <string name="form_sale_error_select">Select a product and customer.</string>
+
+    <string name="form_expense_title">Log Expense</string>
+    <string name="form_expense_subtitle">Track daily operating costs and update net profit</string>
+    <string name="form_expense_category">Category</string>
+    <string name="form_expense_desc">Description</string>
+    <string name="form_expense_desc_hint">e.g. Generator fuel or repairs</string>
+    <string name="form_expense_amount">Amount (%1$s)</string>
+    <string name="form_expense_paid_from">Paid From</string>
+    <string name="form_expense_save">Save Expense</string>
+    <string name="exp_cat_utilities">Utilities</string>
+    <string name="exp_cat_rent">Rent</string>
+    <string name="exp_cat_salaries">Salaries</string>
+    <string name="exp_cat_delivery">Delivery</string>
+    <string name="exp_cat_packaging">Packaging</string>
+    <string name="exp_cat_maintenance">Maintenance</string>
+
+    <string name="form_product_title">Add New Product</string>
+    <string name="form_product_subtitle">Add an item with flexible SKU, category, unit &amp; %1$s pricing</string>
+    <string name="form_product_name">Product Name</string>
+    <string name="form_product_name_hint">e.g. Standard Item</string>
+    <string name="form_product_sku">SKU</string>
+    <string name="form_product_unit">Unit</string>
+    <string name="form_product_unit_hint">pcs, box, kg</string>
+    <string name="form_product_category">Category</string>
+    <string name="form_product_purchase_price">Purchase Price (%1$s)</string>
+    <string name="form_product_sale_price">Sale Price (%1$s)</string>
+    <string name="form_product_qty">Quantity</string>
+    <string name="form_product_reorder">Reorder Level</string>
+    <string name="form_product_save">Add Product</string>
+    <string name="form_product_edit_title">Edit Product</string>
+    <string name="form_product_update">Save Changes</string>
+    <string name="form_product_suggested_categories">Suggested categories</string>
+    <string name="form_product_suggested_units">Suggested units</string>
+    <string name="unit_pcs">pcs</string>
+
+    <!-- Customer & Supplier CRUD dialogs -->
+    <string name="action_add_customer">Add Customer</string>
+    <string name="action_add_supplier">Add Supplier</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_actions">Actions</string>
+    <string name="walk_in_customer">Walk-in (no account)</string>
+    <string name="form_sale_no_products">No products added yet. Add a product first to record a sale.</string>
+    <string name="form_sale_error_credit_customer">Select a saved customer for credit (Udhaar) sales.</string>
+
+    <string name="form_customer_add_title">Add New Customer</string>
+    <string name="form_customer_edit_title">Edit Customer</string>
+    <string name="form_customer_subtitle">Save contact details and optional credit (Udhaar) balance</string>
+    <string name="form_customer_name">Customer Name *</string>
+    <string name="form_customer_name_hint">Enter customer name</string>
+    <string name="form_customer_phone">Phone (Optional)</string>
+    <string name="form_customer_city">Area / City (Optional)</string>
+    <string name="form_customer_balance">Opening Credit Balance (%1$s)</string>
+    <string name="form_customer_balance_edit">Credit Balance Due (%1$s)</string>
+    <string name="form_customer_save">Save Customer</string>
+
+    <string name="form_supplier_add_title">Add New Supplier</string>
+    <string name="form_supplier_edit_title">Edit Supplier</string>
+    <string name="form_supplier_subtitle">Track vendor contacts, category and payable balance</string>
+    <string name="form_supplier_name">Supplier Name *</string>
+    <string name="form_supplier_name_hint">Enter supplier or company name</string>
+    <string name="form_supplier_category">Category</string>
+    <string name="form_supplier_phone">Phone (Optional)</string>
+    <string name="form_supplier_city">Area / City (Optional)</string>
+    <string name="form_supplier_payable">Payable Balance (%1$s)</string>
+    <string name="form_supplier_save">Save Supplier</string>
+
+    <string name="delete_confirm_title">Delete Record?</string>
+    <string name="delete_confirm_body">Remove \"%1$s\" permanently from this device?</string>
+
+    <!-- Clean empty states -->
+    <string name="empty_products">No products added yet. Tap Add Product to start your catalog.</string>
+    <string name="empty_inventory">No inventory items yet. Add products to track stock levels.</string>
+    <string name="empty_sales">No sales recorded yet. Record your first sale to see invoices and revenue.</string>
+    <string name="empty_customers">No customers added yet. Tap Add Customer to build your directory and credit ledger.</string>
+    <string name="empty_suppliers">No suppliers added yet. Tap Add Supplier to track vendors and payables.</string>
+    <string name="empty_purchases">No purchase orders recorded yet.</string>
+    <string name="empty_expenses">No expenses recorded yet. Tap Log Expense to track operating costs.</string>
+    <string name="empty_accounts">No account activity yet. Cash, bank, and wallet balances update automatically from recorded transactions.</string>
+    <string name="empty_chart">No transactions recorded in this period yet.</string>
+    <string name="empty_search_generic">No records match \"%1$s\".</string>
+    <string name="empty_filter_generic">No records match the selected filter.</string>
+    <string name="dashboard_no_revenue_yet">No recorded sales yet</string>
+
+    <!-- Validation & feedback messages -->
+    <string name="msg_owner_required">Owner name is required.</string>
+    <string name="msg_business_required">Business or shop name is required.</string>
+    <string name="msg_profile_saved">Business profile saved on this device.</string>
+    <string name="msg_profile_save_failed">Unable to save business profile.</string>
+    <string name="msg_qty_min">Quantity must be at least 1.</string>
+    <string name="msg_select_valid_product">Please select a valid product.</string>
+    <string name="msg_insufficient_stock">Only %1$s %2$s left in stock.</string>
+    <string name="msg_credit_customer_required">Please select a customer for credit (Udhaar) sales.</string>
+    <string name="msg_sale_saved">Sale %1$s saved.</string>
+    <string name="msg_sale_save_failed">Unable to save sale.</string>
+    <string name="msg_expense_desc_required">Enter a short expense description.</string>
+    <string name="msg_amount_positive">Amount must be greater than zero.</string>
+    <string name="msg_expense_saved">Expense logged.</string>
+    <string name="msg_expense_save_failed">Unable to log expense.</string>
+    <string name="msg_product_name_required">Product name is required.</string>
+    <string name="msg_sku_required">SKU code is required.</string>
+    <string name="msg_valid_prices_required">Enter valid cost and sale prices.</string>
+    <string name="msg_non_negative_stock">Stock quantities cannot be negative.</string>
+    <string name="msg_product_not_found">Product not found.</string>
+    <string name="msg_product_deleted">Product deleted.</string>
+    <string name="msg_product_save_failed">Unable to save product.</string>
+    <string name="msg_customer_name_required">Customer name is required.</string>
+    <string name="msg_balance_non_negative">Balance cannot be negative.</string>
+    <string name="msg_customer_not_found">Customer not found.</string>
+    <string name="msg_customer_deleted">Customer deleted.</string>
+    <string name="msg_customer_save_failed">Unable to save customer.</string>
+    <string name="msg_supplier_name_required">Supplier name is required.</string>
+    <string name="msg_payable_non_negative">Payable balance cannot be negative.</string>
+    <string name="msg_supplier_not_found">Supplier not found.</string>
+    <string name="msg_supplier_deleted">Supplier deleted.</string>
+    <string name="msg_supplier_save_failed">Unable to save supplier.</string>
+    <string name="msg_delete_failed">Unable to delete record.</string>
+    <string name="msg_item_added">%1$s added.</string>
+    <string name="msg_item_updated">%1$s updated.</string>
+
+    <!-- Record Customer Payment (Udhaar Received) -->
+    <string name="action_ok">OK</string>
+    <string name="action_record_payment">Receive Payment</string>
+    <string name="col_note">Note</string>
+    <string name="table_customer_payments_title">Customer Payment History</string>
+    <string name="table_customer_payments_count">%1$d payments received</string>
+    <string name="empty_customer_payments">No customer payments recorded yet. Tap the payment icon next to a customer with credit balance to record Udhaar received.</string>
+    <string name="form_payment_title">Record Customer Payment</string>
+    <string name="form_payment_subtitle">Receive Udhaar payment from %1$s</string>
+    <string name="form_payment_outstanding">Outstanding Balance</string>
+    <string name="form_payment_amount">Amount Received (%1$s) *</string>
+    <string name="form_payment_full_balance">Full balance: %1$s</string>
+    <string name="form_payment_method">Received Into Account</string>
+    <string name="form_payment_date">Payment Date</string>
+    <string name="form_payment_note">Note (Optional)</string>
+    <string name="form_payment_note_hint">e.g. Receipt # or installment note</string>
+    <string name="form_payment_save">Save Payment</string>
+    <string name="msg_payment_received">Payment received from %1$s.</string>
+    <string name="msg_payment_invalid_amount">Enter a valid numeric payment amount.</string>
+    <string name="msg_payment_amount_positive">Payment amount must be greater than zero.</string>
+    <string name="msg_payment_invalid_account">Select a valid cash, bank, or wallet account.</string>
+    <string name="msg_payment_invalid_date">Select a valid payment date.</string>
+    <string name="msg_payment_no_balance">This customer has no outstanding balance.</string>
+    <string name="msg_payment_exceeds_balance">Payment cannot exceed the outstanding balance.</string>
+    <string name="msg_payment_save_failed">Unable to record payment. No balances were changed.</string>
+
+    <!-- System account type labels -->
+    <string name="account_type_till">Till Balance</string>
+    <string name="account_type_bank">Bank Account</string>
+    <string name="account_type_wallet">Mobile Wallet</string>
+    <string name="account_ref_cash">Cash</string>
+    <string name="account_ref_bank">Bank</string>
+    <string name="account_ref_wallet">Wallet</string>
+
+    <!-- Planned module capability lists -->
+    <string-array name="planned_products">
+        <item>Barcode / QR scanning</item>
+        <item>Bulk price updates &amp; custom attributes</item>
+        <item>Product variants &amp; unit conversions</item>
+        <item>Product photo attachments</item>
+    </string-array>
+    <string-array name="planned_inventory">
+        <item>Stock-in / stock-out adjustment log</item>
+        <item>Batch, serial or expiry tracking</item>
+        <item>Low-stock reorder drafts</item>
+        <item>Physical stock count reconciliation</item>
+    </string-array>
+    <string-array name="planned_sales">
+        <item>Multi-item cart POS terminal</item>
+        <item>Discounts, taxes &amp; partial payments</item>
+        <item>Receipt printing &amp; digital sharing</item>
+        <item>Sales returns &amp; refunds</item>
+    </string-array>
+    <string-array name="planned_purchases">
+        <item>Full PO lifecycle (Draft → Received → Paid)</item>
+        <item>Weighted average purchase cost updates</item>
+        <item>Supplier invoice attachment upload</item>
+        <item>Partial delivery receiving</item>
+    </string-array>
+    <string-array name="planned_customers">
+        <item>Individual customer account statements</item>
+        <item>Payment reminder messages</item>
+        <item>Credit limit alerts</item>
+        <item>Retail &amp; wholesale pricing tiers</item>
+    </string-array>
+    <string-array name="planned_suppliers">
+        <item>Supplier payable ledger</item>
+        <item>Payment scheduling &amp; aging</item>
+        <item>Best-price vendor comparison</item>
+        <item>Purchase return debit notes</item>
+    </string-array>
+    <string-array name="planned_expenses">
+        <item>Recurring bill templates</item>
+        <item>Receipt photo capture</item>
+        <item>Category budget caps</item>
+        <item>Monthly variance comparison</item>
+    </string-array>
+    <string-array name="planned_financials">
+        <item>Account-to-account transfers</item>
+        <item>Daily closing cash reconciliation</item>
+        <item>Profit &amp; Loss statement</item>
+        <item>Receivables vs payables aging</item>
+    </string-array>
+    <string-array name="planned_reports">
+        <item>PDF &amp; CSV statement export</item>
+        <item>Top-selling &amp; slow-moving item analysis</item>
+        <item>Tax-ready monthly sales summary</item>
+        <item>Custom date-range comparisons</item>
+    </string-array>
+    <!-- Yearly Hisaab & Complete Accounting Workflows -->
+    <string name="yh_title">Yearly Hisaab</string>
+    <string name="yh_subtitle">Annual profit &amp; loss, ledger &amp; account reconciliation</string>
+    <string name="yh_export_pdf">PDF</string>
+    <string name="yh_export_excel">Excel</string>
+    <string name="yh_export_success">Report exported successfully.</string>
+    <string name="yh_export_failed">Unable to export report.</string>
+    <string name="yh_period_year">Full Year</string>
+    <string name="yh_period_month">Month</string>
+    <string name="yh_period_custom">Custom Range</string>
+    <string name="yh_all_months">All Year</string>
+    <string name="yh_tab_pnl">P&amp;L</string>
+    <string name="yh_tab_monthly">Monthly</string>
+    <string name="yh_tab_accounts">Accounts</string>
+    <string name="yh_tab_ledger">Ledger</string>
+    <string name="yh_gross_sales">Gross Sales</string>
+    <string name="yh_sales_discounts">Less: Discounts</string>
+    <string name="yh_sales_returns">Less: Sales Returns</string>
+    <string name="yh_net_revenue">Net Sales Revenue</string>
+    <string name="yh_cogs">Less: Cost of Goods Sold (COGS)</string>
+    <string name="yh_gross_profit">Gross Profit</string>
+    <string name="yh_operating_expenses">Less: Operating Expenses</string>
+    <string name="yh_operating_profit">Operating Profit</string>
+    <string name="yh_other_income">Add: Other Income</string>
+    <string name="yh_non_operating_expenses">Less: Non-Operating Expenses</string>
+    <string name="yh_net_profit">Net Profit / (Loss)</string>
+    <string name="yh_unknown_cost_warning">%1$d legacy sale(s) have unknown unit cost and are excluded from COGS.</string>
+    <string name="yh_cashflow_notes_title">Non-P&amp;L Cash &amp; Balance Activity</string>
+    <string name="yh_customer_payments_note">Customer payments received (Udhaar)</string>
+    <string name="yh_supplier_payments_note">Supplier payments made</string>
+    <string name="yh_owner_investments">Owner investments</string>
+    <string name="yh_owner_withdrawals">Owner withdrawals</string>
+    <string name="yh_inventory_on_hand">Inventory on hand</string>
+    <string name="yh_receivables">Customer receivables</string>
+    <string name="yh_payables">Supplier payables</string>
+    <string name="yh_monthly_chart_title">Monthly Revenue vs Net Profit (%1$s)</string>
+    <string name="yh_monthly_empty">No transactions recorded for %1$s yet.</string>
+    <string name="yh_col_month">Month</string>
+    <string name="yh_col_revenue">Revenue</string>
+    <string name="yh_col_cogs">COGS</string>
+    <string name="yh_col_net">Net</string>
+    <string name="yh_accounts_empty">No account activity recorded yet.</string>
+    <string name="yh_opening_bal">Opening</string>
+    <string name="yh_inflows">Inflows</string>
+    <string name="yh_outflows">Outflows</string>
+    <string name="yh_closing_bal">Closing</string>
+    <string name="yh_recorded_bal">Recorded</string>
+    <string name="yh_variance">Variance</string>
+    <string name="yh_ledger_empty">No ledger entries in this period.</string>
+    <string name="yh_ledger_count">%1$d entries</string>
+    <string name="yh_pick_range">Pick Dates</string>
+    <string name="yh_custom_range_apply">Apply</string>
+    <string name="yh_non_cash_credit">Credit</string>
+
+    <string name="ledger_type_sale">Sale</string>
+    <string name="ledger_type_sales_return">Return</string>
+    <string name="ledger_type_customer_payment">Udhaar In</string>
+    <string name="ledger_type_purchase">Purchase</string>
+    <string name="ledger_type_supplier_payment">Supplier Paid</string>
+    <string name="ledger_type_expense">Expense</string>
+    <string name="ledger_type_other_income">Other Income</string>
+    <string name="ledger_type_opening_balance">Opening Bal</string>
+    <string name="ledger_type_owner_investment">Investment</string>
+    <string name="ledger_type_owner_withdrawal">Withdrawal</string>
+    <string name="ledger_type_account_transfer">Transfer</string>
+    <string name="ledger_type_adjustment">Adjustment</string>
+
+    <string name="action_new_purchase">New Purchase</string>
+    <string name="action_receive_stock">Receive</string>
+    <string name="action_pay_supplier">Pay Supplier</string>
+    <string name="action_return_sale">Return</string>
+    <string name="action_other_income">Other Income</string>
+    <string name="action_account_entry">Account Entry</string>
+
+    <string name="form_sale_discount">Discount (%1$s)</string>
+    <string name="form_sale_subtotal">Subtotal</string>
+    <string name="form_expense_operating">Operating expense</string>
+    <string name="form_expense_non_operating">Non-operating</string>
+
+    <string name="form_purchase_title">Record Stock Purchase</string>
+    <string name="form_purchase_subtitle">Updates stock &amp; weighted-average cost when received</string>
+    <string name="form_purchase_supplier">Supplier (optional)</string>
+    <string name="form_purchase_direct">Direct Purchase</string>
+    <string name="form_purchase_unit_cost">Unit Cost (%1$s)</string>
+    <string name="form_purchase_received_now">Stock received now</string>
+    <string name="form_purchase_avg_preview">New avg cost: %1$s / %2$s</string>
+    <string name="form_purchase_save">Save Purchase</string>
+
+    <string name="form_receive_title">Receive Purchase %1$s</string>
+    <string name="form_receive_subtitle">Add received goods to stock and update weighted-average cost</string>
+    <string name="form_receive_save">Confirm Receipt</string>
+
+    <string name="form_supplier_payment_title">Pay Supplier</string>
+    <string name="form_supplier_payment_subtitle">Payable balance: %1$s</string>
+    <string name="form_supplier_payment_save">Save Payment</string>
+
+    <string name="form_return_title">Sales Return (%1$s)</string>
+    <string name="form_return_subtitle">Sold %1$d × %2$s</string>
+    <string name="form_return_qty">Return Quantity</string>
+    <string name="form_return_refund">Refund Amount (%1$s)</string>
+    <string name="form_return_restock">Return items back to inventory</string>
+    <string name="form_return_reason">Reason (optional)</string>
+    <string name="form_return_method">Refund Method</string>
+    <string name="form_return_save">Save Return</string>
+
+    <string name="form_income_title">Record Other Income</string>
+    <string name="form_income_subtitle">Commission, scrap, rent, or miscellaneous income</string>
+    <string name="form_income_category">Category</string>
+    <string name="form_income_desc">Description</string>
+    <string name="form_income_save">Save Income</string>
+
+    <string name="form_account_tx_title">Account Entry</string>
+    <string name="form_account_tx_subtitle">Opening balance, owner capital, withdrawal, transfer or adjustment</string>
+    <string name="form_account_tx_type">Entry Type</string>
+    <string name="form_account_tx_from">From Account</string>
+    <string name="form_account_tx_to">To Account</string>
+    <string name="form_account_tx_adj_add">Increase (+)</string>
+    <string name="form_account_tx_adj_sub">Decrease (-)</string>
+    <string name="form_account_tx_save">Save Entry</string>
+
+    <string name="table_supplier_payments_title">Supplier Payment History</string>
+    <string name="table_supplier_payments_count">%1$d payments</string>
+    <string name="empty_supplier_payments">No supplier payments recorded yet.</string>
+    <string name="table_other_income_title">Other Income</string>
+    <string name="table_other_income_count">%1$d entries</string>
+    <string name="empty_other_income">No other income recorded yet.</string>
+    <string name="table_account_tx_title">Account Transfers &amp; Owner Entries</string>
+    <string name="table_account_tx_count">%1$d entries</string>
+    <string name="empty_account_tx">No transfers or owner entries recorded yet.</string>
+    <string name="table_sales_returns_title">Sales Returns &amp; Refunds</string>
+    <string name="table_sales_returns_count">%1$d returns</string>
+    <string name="empty_sales_returns">No sales returns recorded yet.</string>
+    <string name="expense_badge_op">Operating</string>
+    <string name="expense_badge_non_op">Non-Op</string>
+
+    <string name="msg_discount_negative">Discount cannot be negative.</string>
+    <string name="msg_discount_exceeds">Discount cannot exceed the sale subtotal.</string>
+    <string name="msg_valid_date">Select a valid date.</string>
+    <string name="msg_valid_received_date">Select a valid received date.</string>
+    <string name="msg_purchase_cost_negative">Purchase unit cost cannot be negative.</string>
+    <string name="msg_purchase_credit_supplier">Please select a supplier for credit purchases.</string>
+    <string name="msg_purchase_saved">Purchase %1$s saved.</string>
+    <string name="msg_purchase_received">Purchase %1$s received.</string>
+    <string name="msg_purchase_not_found">Purchase order not found.</string>
+    <string name="msg_purchase_already_received">This purchase has already been received.</string>
+    <string name="msg_purchase_save_failed">Unable to record purchase. No balances or stock were changed.</string>
+    <string name="msg_receive_save_failed">Unable to receive purchase. No stock was changed.</string>
+    <string name="msg_supplier_no_payable">This supplier has no payable balance.</string>
+    <string name="msg_supplier_overpay">Payment cannot exceed the payable balance.</string>
+    <string name="msg_supplier_paid">Payment sent to %1$s.</string>
+    <string name="msg_supplier_pay_failed">Unable to record supplier payment. No balances were changed.</string>
+    <string name="msg_return_saved">Sales return saved for %1$s.</string>
+    <string name="msg_return_save_failed">Unable to record sales return. No balances or stock were changed.</string>
+    <string name="msg_return_sale_missing">Sale record not found.</string>
+    <string name="msg_return_qty_exceeded">Only %1$s item(s) remain returnable for this sale.</string>
+    <string name="msg_return_refund_negative">Refund amount cannot be negative.</string>
+    <string name="msg_return_refund_exceeds">Refund cannot exceed the original sale total.</string>
+    <string name="msg_return_credit_customer">Customer credit refund requires a linked customer.</string>
+    <string name="msg_income_desc_required">Enter a short income description.</string>
+    <string name="msg_income_saved">Other income saved.</string>
+    <string name="msg_income_save_failed">Unable to save income. No balances were changed.</string>
+    <string name="msg_account_tx_saved">Account entry saved.</string>
+    <string name="msg_account_tx_failed">Unable to save account entry. No balances were changed.</string>
+    <string name="msg_account_dest_required">Select a destination account.</string>
+    <string name="msg_account_src_required">Select a source account.</string>
+    <string name="msg_account_both_required">Select both source and destination accounts.</string>
+    <string name="msg_account_same">Source and destination accounts must be different.</string>
+    <string name="msg_account_one_required">Select one account to increase or decrease.</string>
+</resources>
